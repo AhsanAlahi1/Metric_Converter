@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MetricConverter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav id="navbar">
+        <a href="index.html"><img src="images/logo.png" class="logo" alt="logo"></a>
+        <div class="nav-items">
+            <ul class="flex">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="History.html">History</a></li>
+                <li><a href="Artical.html">Articles</a></li>
+                <li><a href="FaQs.html">FAQs</a></li>
+            </ul>
+        </div>
+        <img src="images/menu icon.png" alt="menu icon" id="menu-icon" style="height: 20px;">
+    </nav>
+    <!-- secoond navber -->
+    <!-- sider-navbar start -->
+    <div id="side-navbar">
+        <div class="logo-sec">
+            <img src="images/logo.png" alt="logo" style="height: 30px;">
+            <img src="images/crosse.png" id="crose-icon" alt="crose image">
+        </div>
+        <div class="side-nav-items">
+            <ul>
+                <li><a href="Index.html">Home</a></li>
+                <li><a href="History.html">History</a></li>
+                <li><a href="Artical.html">Articles</a></li>
+                <li><a href="FaQs.html">FAQs</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- sider-navbar end -->
+    <div id="second-nav" class="flex">
+        <ul class="flex">
+            <li><a href="Area.html">Area</a></li>
+            <li><a href="Lenght.html">Length</a></li>
+            <li><a href="Volume.html">Volume</a></li>
+            <li><a href="Mass.html">Mass</a></li>
+            <li><a href="Temperature.html">Temperature</a></li>
+            <li><a href="Currency.html">Currency</a></li>
+        </ul>
+    </div>
+
+    <!-- navbar end -->
+
+
+
+
+
+    <!-- volume converter start -->
+    <div class="artical-heading">
+        <h1>Volume Converter</h1>
+    </div>
+    <section class="conversion">
+        <div class="converter-box">
+            <div class="con-sec1">
+                <select class="dropdown1" id="Volume-dropdown1">
+                    <option value="Fluid Ounces">Fluid Ounces</option>
+                    <option value="Milliliters">Milliliters</option>
+                    <option value="Gallons">Gallons</option>
+                    <option value="Liters">Liters</option>
+                    <option value="Cubic Feet">Cubic Feet</option>
+                    <option value="Cubic Meters">Cubic Meters</option>
+                    <option value="Cubic Yards">Cubic Yards</option>
+                </select>
+
+                <select class="dropdown2" id="Volume-dropdown2">
+                    <option value="Milliliters">Milliliters</option>
+                    <option value="Fluid Ounces">Fluid Ounces</option>
+                    <option value="Gallons">Gallons</option>
+                    <option value="Liters">Liters</option>
+                    <option value="Cubic Feet">Cubic Feet</option>
+                    <option value="Cubic Meters">Cubic Meters</option>
+                    <option value="Cubic Yards">Cubic Yards</option>
+                </select>
+            </div>
+            <div class="con-sec2">
+                <input type="number" class="converter-input" id="Volume-input" placeholder="Enter The Value">
+                <h2 id="Volume-result" class="converter-result"></h2>
+            </div>
+            <button class="convert-button" id="Volume-btn">Convert</button>
+        </div>
+    </section>
+
+    <!-- Volume converter end -->
+
+
+        <!-- footer section start-->
+    <footer>
+        <div class="footer">
+            <div class="footer-sec1">
+                <img src="images/logo.png" alt="logo">
+                <h2>Metric Converter</h2>
+            </div>
+            <div class="footer-sec2">
+                <h2>Contact</h2>
+                <p>+92 3338281608</p>
+                <p>ahsanilahi540@gmail.com</p>
+            </div>
+            <div class="footer-sec3">
+                <h2>Company</h2>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="History.html">History</a></p>
+                <p><a href="Artical.html">Artical</a></p>
+                <p><a href="FaQs.html">FaQs</a></p>
+            </div>
+        </div>
+        <div class="copyright" style="border-top: 2px solid black;">
+            <p>&copy; 2025 My Website. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- footer section end -->
+
+
+
+</body>
+<script src="script.js"></script>
+
+<script>
+
+    document.getElementById("Volume-btn").addEventListener('click', () => {
+        let Volume_to = document.getElementById("Volume-dropdown2").value;
+        let Volume_from = document.getElementById("Volume-dropdown1").value;
+        let Volume_value = document.getElementById("Volume-input").value;
+        let Volume_result = 0;
+
+        // Fluid Ounces values
+        if (Volume_from === "Fluid Ounces" && Volume_to === "Milliliters") Volume_result = Volume_value * 29.57353;
+        else if (Volume_from === "Fluid Ounces" && Volume_to === "Gallons") Volume_result = Volume_value / 128;
+        else if (Volume_from === "Fluid Ounces" && Volume_to === "Liters") Volume_result = Volume_value * 0.0295735;
+        else if (Volume_from === "Fluid Ounces" && Volume_to === "Cubic Feet") Volume_result = Volume_value / 957.506;
+        else if (Volume_from === "Fluid Ounces" && Volume_to === "Cubic Meters") Volume_result = Volume_value / 33814;
+        else if (Volume_from === "Fluid Ounces" && Volume_to === "Cubic Yards") Volume_result = Volume_value / 25992;
+
+        // millimeter values
+        else if (Volume_from === "Milliliters" && Volume_to === "Fluid Ounces") Volume_result = Volume_value / 29.5735;
+        else if (Volume_from === "Milliliters" && Volume_to === "Gallons") Volume_result = Volume_value / 3785.41;
+        else if (Volume_from === "Milliliters" && Volume_to === "Liters") Volume_result = Volume_value / 1000;
+        else if (Volume_from === "Milliliters" && Volume_to === "Cubic Feet") Volume_result = Volume_value / 28316.8;
+        else if (Volume_from === "Milliliters" && Volume_to === "Cubic Meters") Volume_result = Volume_value / 1000000;
+        else if (Volume_from === "Milliliters" && Volume_to === "Cubic Yards") Volume_result = Volume_value / 764555;
+
+        // gallons values
+        else if (Volume_from === "Gallons" && Volume_to === "Milliliters") Volume_result = Volume_value * 3785.41;
+        else if (Volume_from === "Gallons" && Volume_to === "Fluid Ounces") Volume_result = Volume_value * 128;
+        else if (Volume_from === "Gallons" && Volume_to === "Liters") Volume_result = Volume_value * 3.78541;
+        else if (Volume_from === "Gallons" && Volume_to === "Cubic Feet") Volume_result = Volume_value / 7.48052;
+        else if (Volume_from === "Gallons" && Volume_to === "Cubic Meters") Volume_result = Volume_value * 0.00378541;
+        else if (Volume_from === "Gallons" && Volume_to === "Cubic Yards") Volume_result = Volume_value / 201.974;
+
+        // liters values
+        else if (Volume_from === "Liters" && Volume_to === "Milliliters") Volume_result = Volume_value * 1000;
+        else if (Volume_from === "Liters" && Volume_to === "Fluid Ounces") Volume_result = Volume_value / 0.0295735;
+        else if (Volume_from === "Liters" && Volume_to === "Gallons") Volume_result = Volume_value / 3.78541;
+        else if (Volume_from === "Liters" && Volume_to === "Cubic Feet") Volume_result = Volume_value / 28.3168;
+        else if (Volume_from === "Liters" && Volume_to === "Cubic Meters") Volume_result = Volume_value / 1000;
+        else if (Volume_from === "Liters" && Volume_to === "Cubic Yards") Volume_result = Volume_value / 764.555;
+
+        // cubic feet values
+        else if (Volume_from === "Cubic Feet" && Volume_to === "Milliliters") Volume_result = Volume_value * 28316.8;
+        else if (Volume_from === "Cubic Feet" && Volume_to === "Fluid Ounces") Volume_result = Volume_value * 957.506;
+        else if (Volume_from === "Cubic Feet" && Volume_to === "Gallons") Volume_result = Volume_value * 7.48052;
+        else if (Volume_from === "Cubic Feet" && Volume_to === "Liters") Volume_result = Volume_value * 28.3168;
+        else if (Volume_from === "Cubic Feet" && Volume_to === "Cubic Meters") Volume_result = Volume_value * 0.0283168;
+        else if (Volume_from === "Cubic Feet" && Volume_to === "Cubic Yards") Volume_result = Volume_value / 27;
+
+        // cubic meters values
+        else if (Volume_from === "Cubic Meters" && Volume_to === "Milliliters") Volume_result = Volume_value * 1000000;
+        else if (Volume_from === "Cubic Meters" && Volume_to === "Fluid Ounces") Volume_result = Volume_value * 33814;
+        else if (Volume_from === "Cubic Meters" && Volume_to === "Gallons") Volume_result = Volume_value / 0.00378541;
+        else if (Volume_from === "Cubic Meters" && Volume_to === "Liters") Volume_result = Volume_value * 1000;
+        else if (Volume_from === "Cubic Meters" && Volume_to === "Cubic Feet") Volume_result = Volume_value / 0.0283168;
+        else if (Volume_from === "Cubic Meters" && Volume_to === "Cubic Yards") Volume_result = Volume_value * 1.30795;
+
+        // cubic yards values
+        else if (Volume_from === "Cubic Yards" && Volume_to === "Milliliters") Volume_result = Volume_value * 764555;
+        else if (Volume_from === "Cubic Yards" && Volume_to === "Fluid Ounces") Volume_result = Volume_value * 25992;
+        else if (Volume_from === "Cubic Yards" && Volume_to === "Gallons") Volume_result = Volume_value * 201.974;
+        else if (Volume_from === "Cubic Yards" && Volume_to === "Liters") Volume_result = Volume_value * 764.555;
+        else if (Volume_from === "Cubic Yards" && Volume_to === "Cubic Feet") Volume_result = Volume_value * 27;
+        else if (Volume_from === "Cubic Yards" && Volume_to === "Cubic Meters") Volume_result = Volume_value / 1.30795;
+
+
+
+
+        document.getElementById("Volume-result").innerText = Volume_result + " " + Volume_to;
+
+
+        if (Volume_from === Volume_to) {
+            document.getElementById("Volume-result").innerText = "Please Choose A Different Values ";
+        } else if (Volume_value == "") {
+            document.getElementById("Volume-result").innerText = "Please Enter Some Value ";
+        }
+    });
+
+</script>
+
+</html>

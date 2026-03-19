@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MetricConverter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav id="navbar">
+        <a href="index.html"><img src="images/logo.png" class="logo" alt="logo"></a>
+        <div class="nav-items">
+            <ul class="flex">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="History.html">History</a></li>
+                <li><a href="Artical.html">Articles</a></li>
+                <li><a href="FaQs.html">FAQs</a></li>
+            </ul>
+        </div>
+        <img src="images/menu icon.png" alt="menu icon" id="menu-icon" style="height: 20px;">
+    </nav>
+    <!-- secoond navber -->
+    <!-- sider-navbar start -->
+    <div id="side-navbar">
+        <div class="logo-sec">
+            <img src="images/logo.png" alt="logo" style="height: 30px;">
+            <img src="images/crosse.png" id="crose-icon" alt="crose image">
+        </div>
+        <div class="side-nav-items">
+            <ul>
+                <li><a href="Index.html">Home</a></li>
+                <li><a href="History.html">History</a></li>
+                <li><a href="Artical.html">Articles</a></li>
+                <li><a href="FaQs.html">FAQs</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- sider-navbar end -->
+    <div id="second-nav" class="flex">
+        <ul class="flex">
+            <li><a href="Area.html">Area</a></li>
+            <li><a href="Lenght.html">Length</a></li>
+            <li><a href="Volume.html">Volume</a></li>
+            <li><a href="Mass.html">Mass</a></li>
+            <li><a href="Temperature.html">Temperature</a></li>
+            <li><a href="Currency.html">Currency</a></li>
+        </ul>
+    </div>
+
+    <!-- navbar end -->
+
+
+
+
+
+
+
+
+    <!-- mass converter start -->
+    <div class="artical-heading">
+        <h1>Mass Converter</h1>
+    </div>
+
+    <section class="conversion">
+        <div class="converter-box">
+            <div class="con-sec1">
+                <select class="dropdown1" id="mass-dropdown1">
+                    <option value="Ounces">Ounces</option>
+                    <option value="grams">grams</option>
+                    <option value="Pounds">Pounds</option>
+                    <option value="kilograms">kilograms</option>
+                    <option value="short tons">short tons</option>
+                    <option value="metric ton">metric ton</option>
+                </select>
+
+                <select class="dropdown2" id="mass-dropdown2">
+                    <option value="grams">grams</option>
+                    <option value="Ounces">Ounces</option>
+                    <option value="Pounds">Pounds</option>
+                    <option value="kilograms">kilograms</option>
+                    <option value="short tons">short tons</option>
+                    <option value="metric ton">metric ton</option>
+                </select>
+            </div>
+            <div class="con-sec2">
+                <input type="number" class="converter-input" id="mass-input" placeholder="Enter The Value">
+                <h2 id="mass-result" class="converter-result"></h2>
+            </div>
+            <button class="convert-button" id="mass-btn">Convert</button>
+        </div>
+    </section>
+
+    <!-- mass converter end -->
+
+        <!-- footer section start-->
+    <footer>
+        <div class="footer">
+            <div class="footer-sec1">
+                <img src="images/logo.png" alt="logo">
+                <h2>Metric Converter</h2>
+            </div>
+            <div class="footer-sec2">
+                <h2>Contact</h2>
+                <p>+92 3338281608</p>
+                <p>ahsanilahi540@gmail.com</p>
+            </div>
+            <div class="footer-sec3">
+                <h2>Company</h2>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="History.html">History</a></p>
+                <p><a href="Artical.html">Artical</a></p>
+                <p><a href="FaQs.html">FaQs</a></p>
+            </div>
+        </div>
+        <div class="copyright" style="border-top: 2px solid black;">
+            <p>&copy; 2025 My Website. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- footer section end -->
+
+
+</body>
+<script src="script.js"></script>
+
+<script>
+
+    document.getElementById("mass-btn").addEventListener('click', () => {
+        let mass_to = document.getElementById("mass-dropdown2").value;
+        let mass_from = document.getElementById("mass-dropdown1").value;
+        let mass_value = document.getElementById("mass-input").value;
+        let mass_result = 0;
+
+        // ounces values
+        if (mass_from === "Ounces" && mass_to === "grams") mass_result = mass_value * 28.3495;
+        else if (mass_from === "Ounces" && mass_to === "Pounds") mass_result = mass_value / 16;
+        else if (mass_from === "Ounces" && mass_to === "kilograms") mass_result = mass_value * 0.0283495;
+        else if (mass_from === "Ounces" && mass_to === "short tons") mass_result = mass_value / 32000;
+        else if (mass_from === "Ounces" && mass_to === "metric ton") mass_result = mass_value / 35273.96195;
+
+
+        // gram values 
+        else if (mass_from === "grams" && mass_to === "Ounces") mass_result = mass_value / 28.3495;
+        else if (mass_from === "grams" && mass_to === "Pounds") mass_result = mass_value / 453.59237;
+        else if (mass_from === "grams" && mass_to === "kilograms") mass_result = mass_value / 1000;
+        else if (mass_from === "grams" && mass_to === "short tons") mass_result = mass_value / 907184.74;
+        else if (mass_from === "grams" && mass_to === "metric ton") mass_result = mass_value / 1000000;
+
+        // pounds values
+
+        else if (mass_from === "Pounds" && mass_to === "kilograms") mass_result = mass_value * 0.45359237;
+        else if (mass_from === "Pounds" && mass_to === "short tons") mass_result = mass_value / 2000;
+        else if (mass_from === "Pounds" && mass_to === "metric ton") mass_result = mass_value / 2204.62262;
+        else if (mass_from === "Pounds" && mass_to === "Ounces") mass_result = mass_value * 16;
+        else if (mass_from === "Pounds" && mass_to === "grams") mass_result = mass_value * 453.59237;
+
+        // kilogram values
+
+        else if (mass_from === "kilograms" && mass_to === "short tons") mass_result = mass_value / 907.18474;
+        else if (mass_from === "kilograms" && mass_to === "metric ton") mass_result = mass_value / 1000;
+        else if (mass_from === "kilograms" && mass_to === "Ounces") mass_result = mass_value / 0.0283495;
+        else if (mass_from === "kilograms" && mass_to === "Pounds") mass_result = mass_value / 0.45359237;
+        else if (mass_from === "kilograms" && mass_to === "grams") mass_result = mass_value * 1000;
+
+        // short ton values
+
+        else if (mass_from === "short tons" && mass_to === "metric ton") mass_result = mass_value * 0.90718474;
+        else if (mass_from === "short tons" && mass_to === "Ounces") mass_result = mass_value * 32000;
+        else if (mass_from === "short tons" && mass_to === "Pounds") mass_result = mass_value * 2000;
+        else if (mass_from === "short tons" && mass_to === "kilograms") mass_result = mass_value * 907.18474;
+        else if (mass_from === "short tons" && mass_to === "grams") mass_result = mass_value * 907184.74;
+
+        // metric ton values
+
+        else if (mass_from === "metric ton" && mass_to === "Ounces") mass_result = mass_value * 35273.96195;
+        else if (mass_from === "metric ton" && mass_to === "short tons") mass_result = mass_value / 0.90718474;
+        else if (mass_from === "metric ton" && mass_to === "Pounds") mass_result = mass_value * 2204.62262;
+        else if (mass_from === "metric ton" && mass_to === "kilograms") mass_result = mass_value * 1000;
+        else if (mass_from === "metric ton" && mass_to === "grams") mass_result = mass_value * 1000000;
+
+
+        document.getElementById("mass-result").innerText = mass_result + " " + mass_to;
+
+
+        if (mass_from === mass_to) {
+            document.getElementById("mass-result").innerText = "Please Choose A Different Values ";
+        } else if (mass_value == "") {
+            document.getElementById("mass-result").innerText = "Please Enter Some Value ";
+        }
+    });
+</script>
+
+</html>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MetricConverter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav id="navbar">
+        <a href="index.html"><img src="images/logo.png" class="logo" alt="logo"></a>
+        <div class="nav-items">
+            <ul class="flex">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="History.html">History</a></li>
+                <li><a href="Artical.html">Articles</a></li>
+                <li><a href="FaQs.html">FAQs</a></li>
+            </ul>
+        </div>
+        <img src="images/menu icon.png" alt="menu icon" id="menu-icon" style="height: 20px;">
+    </nav>
+    <!-- secoond navber -->
+    <!-- sider-navbar start -->
+    <div id="side-navbar">
+        <div class="logo-sec">
+            <img src="images/logo.png" alt="logo" style="height: 30px;">
+            <img src="images/crosse.png" id="crose-icon" alt="crose image">
+        </div>
+        <div class="side-nav-items">
+            <ul>
+                <li><a href="Index.html">Home</a></li>
+                <li><a href="History.html">History</a></li>
+                <li><a href="Artical.html">Articles</a></li>
+                <li><a href="FaQs.html">FAQs</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- sider-navbar end -->
+    <div id="second-nav" class="flex">
+        <ul class="flex">
+            <li><a href="Area.html">Area</a></li>
+            <li><a href="Lenght.html">Length</a></li>
+            <li><a href="Volume.html">Volume</a></li>
+            <li><a href="Mass.html">Mass</a></li>
+            <li><a href="Temperature.html">Temperature</a></li>
+            <li><a href="Currency.html">Currency</a></li>
+        </ul>
+    </div>
+
+    <!-- navbar end -->
+
+
+
+    <!-- AREA CONVERTER SECTION START -->
+
+    <div class="artical-heading">
+        <h1>Area Converter</h1>
+    </div>
+    <section class="conversion">
+        <div class="converter-box">
+            <div class="con-sec1">
+                <select class="dropdown1" id="Area-dropdown1">
+                    <option value="Square Inches">Square Inches</option>
+                    <option value="Square Millimeters">Square Millimeters</option>
+                    <option value="Square Feet">Square Feet</option>
+                    <option value="Square Meters">Square Meters</option>
+                    <option value="Square Yards">Square Yards</option>
+                    <option value="Acres">Acres</option>
+                    <option value="Hectares">Hectares</option>
+                    <option value="Square Miles">Square Miles</option>
+                    <option value="Square Kilometers">Square Kilometers</option>
+                </select>
+
+                <select class="dropdown2" id="Area-dropdown2">
+                    <option value="Square Millimeters">Square Millimeters</option>
+                    <option value="Square Inches">Square Inches</option>
+                    <option value="Square Feet">Square Feet</option>
+                    <option value="Square Meters">Square Meters</option>
+                    <option value="Square Yards">Square Yards</option>
+                    <option value="Acres">Acres</option>
+                    <option value="Hectares">Hectares</option>
+                    <option value="Square Miles">Square Miles</option>
+                    <option value="Square Kilometers">Square Kilometers</option>
+                </select>
+            </div>
+            <div class="con-sec2">
+                <input type="number" id="Area-input" placeholder="Enter The Value">
+                <h2 id="Area-result"></h2>
+            </div>
+            <button class="convert-button" id="Area-btn">Convert</button>
+        </div>
+    </section>
+
+    <!-- area converter end -->
+
+        <!-- footer section start-->
+    <footer>
+        <div class="footer">
+            <div class="footer-sec1">
+                <img src="images/logo.png" alt="logo">
+                <h2>Metric Converter</h2>
+            </div>
+            <div class="footer-sec2">
+                <h2>Contact</h2>
+                <p>+92 3338281608</p>
+                <p>ahsanilahi540@gmail.com</p>
+            </div>
+            <div class="footer-sec3">
+                <h2>Company</h2>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="History.html">History</a></p>
+                <p><a href="Artical.html">Artical</a></p>
+                <p><a href="FaQs.html">FaQs</a></p>
+            </div>
+        </div>
+        <div class="copyright" style="border-top: 2px solid black;">
+            <p>&copy; 2025 My Website. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- footer section end -->
+
+
+
+
+
+
+
+</body>
+<script src="script.js"></script>
+
+<script>
+    document.getElementById("Area-btn").addEventListener('click', () => {
+        let Area_to = document.getElementById("Area-dropdown2").value;
+        let Area_from = document.getElementById("Area-dropdown1").value;
+        let Area_value = document.getElementById("Area-input").value;
+        let Area_result = 0;
+
+        //  Square inches values
+        if (Area_from === "Square Inches" && Area_to === "Square Millimeters") Area_result = Area_value * 645.16;
+        else if (Area_from === "Square Inches" && Area_to === "Square Feet") Area_result = Area_value / 144;
+        else if (Area_from === "Square Inches" && Area_to === "Square Meters") Area_result = Area_value * 0.00064516;
+        else if (Area_from === "Square Inches" && Area_to === "Square Yards") Area_result = Area_value / 1296;
+        else if (Area_from === "Square Inches" && Area_to === "Acres") Area_result = Area_value / 6272640;
+        else if (Area_from === "Square Inches" && Area_to === "Hectares") Area_result = Area_value / 15500031;
+        else if (Area_from === "Square Inches" && Area_to === "Square Miles") Area_result = Area_value / 4014489600;
+        else if (Area_from === "Square Inches" && Area_to === "Square Kilometers") Area_result = Area_value / 1550003100;
+
+        // Square Millimeters values
+        else if (Area_from === "Square Millimeters" && Area_to === "Square Inches") Area_result = Area_value / 645.16;
+        else if (Area_from === "Square Millimeters" && Area_to === "Square Feet") Area_result = Area_value / 92903.04;
+        else if (Area_from === "Square Millimeters" && Area_to === "Square Meters") Area_result = Area_value / 1000000;
+        else if (Area_from === "Square Millimeters" && Area_to === "Square Yards") Area_result = Area_value / 836127.36;
+        else if (Area_from === "Square Millimeters" && Area_to === "Acres") Area_result = Area_value / 4046856422.4;
+        else if (Area_from === "Square Millimeters" && Area_to === "Hectares") Area_result = Area_value / 10000000000;
+        else if (Area_from === "Square Millimeters" && Area_to === "Square Miles") Area_result = Area_value / 2589988110336;
+        else if (Area_from === "Square Millimeters" && Area_to === "Square Kilometers") Area_result = Area_value / 1000000000000;
+        // Square Feet values
+        else if (Area_from === "Square Feet" && Area_to === "Square Inches") Area_result = Area_value * 144;
+        else if (Area_from === "Square Feet" && Area_to === "Square Millimeters") Area_result = Area_value * 92903.04;
+        else if (Area_from === "Square Feet" && Area_to === "Square Meters") Area_result = Area_value * 0.09290304;
+        else if (Area_from === "Square Feet" && Area_to === "Square Yards") Area_result = Area_value / 9;
+        else if (Area_from === "Square Feet" && Area_to === "Acres") Area_result = Area_value / 43560;
+        else if (Area_from === "Square Feet" && Area_to === "Hectares") Area_result = Area_value / 107639.104;
+        else if (Area_from === "Square Feet" && Area_to === "Square Miles") Area_result = Area_value / 27878400;
+        else if (Area_from === "Square Feet" && Area_to === "Square Kilometers") Area_result = Area_value / 10763910.4;
+        // Square Meters values
+        else if (Area_from === "Square Meters" && Area_to === "Square Inches") Area_result = Area_value * 1550.0031;
+        else if (Area_from === "Square Meters" && Area_to === "Square Millimeters") Area_result = Area_value * 1000000;
+        else if (Area_from === "Square Meters" && Area_to === "Square Feet") Area_result = Area_value / 0.09290304;
+        else if (Area_from === "Square Meters" && Area_to === "Square Yards") Area_result = Area_value * 1.19599;
+        else if (Area_from === "Square Meters" && Area_to === "Acres") Area_result = Area_value / 4046.85642;
+        else if (Area_from === "Square Meters" && Area_to === "Hectares") Area_result = Area_value / 10000;
+        else if (Area_from === "Square Meters" && Area_to === "Square Miles") Area_result = Area_value / 2589988.11;
+        else if (Area_from === "Square Meters" && Area_to === "Square Kilometers") Area_result = Area_value / 1000000;
+        // Square Yards values
+        else if (Area_from === "Square Yards" && Area_to === "Square Inches") Area_result = Area_value * 1296;
+        else if (Area_from === "Square Yards" && Area_to === "Square Millimeters") Area_result = Area_value * 836127.36;
+        else if (Area_from === "Square Yards" && Area_to === "Square Feet") Area_result = Area_value * 9;
+        else if (Area_from === "Square Yards" && Area_to === "Square Meters") Area_result = Area_value / 1.19599;
+        else if (Area_from === "Square Yards" && Area_to === "Acres") Area_result = Area_value / 4840;
+        else if (Area_from === "Square Yards" && Area_to === "Hectares") Area_result = Area_value / 11959.9;
+        else if (Area_from === "Square Yards" && Area_to === "Square Miles") Area_result = Area_value / 3097600;
+        else if (Area_from === "Square Yards" && Area_to === "Square Kilometers") Area_result = Area_value / 1195990;
+        // Acres values
+        else if (Area_from === "Acres" && Area_to === "Square Inches") Area_result = Area_value * 6272640;
+        else if (Area_from === "Acres" && Area_to === "Square Millimeters") Area_result = Area_value * 4046856422.4;
+        else if (Area_from === "Acres" && Area_to === "Square Feet") Area_result = Area_value * 43560;
+        else if (Area_from === "Acres" && Area_to === "Square Meters") Area_result = Area_value * 4046.85642;
+        else if (Area_from === "Acres" && Area_to === "Square Yards") Area_result = Area_value * 4840;
+        else if (Area_from === "Acres" && Area_to === "Hectares") Area_result = Area_value * 0.404685642;
+        else if (Area_from === "Acres" && Area_to === "Square Miles") Area_result = Area_value / 640;
+        else if (Area_from === "Acres" && Area_to === "Square Kilometers") Area_result = Area_value * 0.00404685642;
+        // Hectares values
+        else if (Area_from === "Hectares" && Area_to === "Square Inches") Area_result = Area_value * 15500031;
+        else if (Area_from === "Hectares" && Area_to === "Square Millimeters") Area_result = Area_value * 10000000000;
+        else if (Area_from === "Hectares" && Area_to === "Square Feet") Area_result = Area_value * 107639.104;
+        else if (Area_from === "Hectares" && Area_to === "Square Meters") Area_result = Area_value * 10000;
+        else if (Area_from === "Hectares" && Area_to === "Square Yards") Area_result = Area_value * 11959.9;
+        else if (Area_from === "Hectares" && Area_to === "Acres") Area_result = Area_value / 0.404685642;
+        else if (Area_from === "Hectares" && Area_to === "Square Miles") Area_result = Area_value * 0.00386102;
+        else if (Area_from === "Hectares" && Area_to === "Square Kilometers") Area_result = Area_value;
+        // Square Miles values
+        else if (Area_from === "Square Miles" && Area_to === "Square Inches") Area_result = Area_value * 4014489600;
+        else if (Area_from === "Square Miles" && Area_to === "Square Millimeters") Area_result = Area_value * 2589988110336;
+        else if (Area_from === "Square Miles" && Area_to === "Square Feet") Area_result = Area_value * 27878400;
+        else if (Area_from === "Square Miles" && Area_to === "Square Meters") Area_result = Area_value * 2589988.11;
+        else if (Area_from === "Square Miles" && Area_to === "Square Yards") Area_result = Area_value * 3097600;
+        else if (Area_from === "Square Miles" && Area_to === "Acres") Area_result = Area_value * 640;
+        else if (Area_from === "Square Miles" && Area_to === "Hectares") Area_result = Area_value / 0.00386102;
+        else if (Area_from === "Square Miles" && Area_to === "Square Kilometers") Area_result = Area_value * 2.58999;
+        // Square Kilometers values
+        else if (Area_from === "Square Kilometers" && Area_to === "Square Inches") Area_result = Area_value * 1550003100;
+        else if (Area_from === "Square Kilometers" && Area_to === "Square Millimeters") Area_result = Area_value * 1000000000000;
+        else if (Area_from === "Square Kilometers" && Area_to === "Square Feet") Area_result = Area_value * 10763910.4;
+        else if (Area_from === "Square Kilometers" && Area_to === "Square Meters") Area_result = Area_value * 1000000;
+        else if (Area_from === "Square Kilometers" && Area_to === "Square Yards") Area_result = Area_value * 1195990;
+        else if (Area_from === "Square Kilometers" && Area_to === "Acres") Area_result = Area_value / 0.00404685642;
+        else if (Area_from === "Square Kilometers" && Area_to === "Hectares") Area_result = Area_value / 0.00386102;
+        else if (Area_from === "Square Kilometers" && Area_to === "Square Miles") Area_result = Area_value / 2.58999;
+
+
+
+
+        document.getElementById("Area-result").innerText = Area_result + " " + Area_to;
+
+
+        if (Area_from === Area_to) {
+            document.getElementById("Area-result").innerText = "Please Choose A Different Values ";
+        } else if (Area_value == "") {
+            document.getElementById("Area-result").innerText = "Please Enter Some Value ";
+        }
+    });
+
+</script>
+
+</html>

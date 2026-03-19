@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MetricConverter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav id="navbar">
+        <a href="index.html"><img src="images/logo.png" class="logo" alt="logo"></a>
+        <div class="nav-items">
+            <ul class="flex">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="History.html">History</a></li>
+                <li><a href="Artical.html">Articles</a></li>
+                <li><a href="FaQs.html">FAQs</a></li>
+            </ul>
+        </div>
+        <img src="images/menu icon.png" alt="menu icon" id="menu-icon" style="height: 20px;">
+    </nav>
+    <!-- secoond navber -->
+    <!-- sider-navbar start -->
+    <div id="side-navbar">
+        <div class="logo-sec">
+            <img src="images/logo.png" alt="logo" style="height: 30px;">
+            <img src="images/crosse.png" id="crose-icon" alt="crose image">
+        </div>
+        <div class="side-nav-items">
+            <ul>
+                <li><a href="Index.html">Home</a></li>
+                <li><a href="History.html">History</a></li>
+                <li><a href="Artical.html">Articles</a></li>
+                <li><a href="FaQs.html">FAQs</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- sider-navbar end -->
+    <div id="second-nav" class="flex">
+        <ul class="flex">
+            <li><a href="Area.html">Area</a></li>
+            <li><a href="Lenght.html">Length</a></li>
+            <li><a href="Volume.html">Volume</a></li>
+            <li><a href="Mass.html">Mass</a></li>
+            <li><a href="Temperature.html">Temperature</a></li>
+            <li><a href="Currency.html">Currency</a></li>
+        </ul>
+    </div>
+
+    <!-- navbar end -->
+
+    
+    <!-- Lenght converter start -->
+    <div class="artical-heading">
+        <h1>Currency Converter</h1>
+    </div>
+    <section class="conversion">
+        <div class="converter-box">
+            <div class="con-sec1">
+                <select class="dropdown1" id="currency-dropdown1">
+                    <option value="PKR">PKR</option>
+                    <option value="USD">USD</option>
+                    <option value="INR">INR</option>
+                    <option value="EUR">EUR</option>
+                    <option value="GBP">GBP</option>
+                </select>
+
+                <select class="dropdown2" id="currency-dropdown2">
+                    <option value="USD">USD</option>
+                    <option value="PKR">PKR</option>
+                    <option value="INR">INR</option>
+                    <option value="EUR">EUR</option>
+                    <option value="GBP">GBP</option>
+                </select>
+            </div>
+            <div class="currency-con-sec2">
+                <input type="number" id="currency-input" placeholder="Enter The Value">
+                <h2 id="currency-result"></h2>
+            </div>
+            <button class="convert-button" id="currency-btn">Convert</button>
+        </div>
+    </section>
+
+    <!-- Lenght converter end -->
+
+
+
+
+
+
+
+    <!-- footer section start-->
+    <footer>
+        <div class="footer">
+            <div class="footer-sec1">
+                <img src="images/logo.png" alt="logo">
+                <h2>Metric Converter</h2>
+            </div>
+            <div class="footer-sec2">
+                <h2>Contact</h2>
+                <p>+92 3338281608</p>
+                <p>ahsanilahi540@gmail.com</p>
+            </div>
+            <div class="footer-sec3">
+                <h2>Company</h2>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="History.html">History</a></p>
+                <p><a href="Artical.html">Artical</a></p>
+                <p><a href="FaQs.html">FaQs</a></p>
+            </div>
+        </div>
+        <div class="copyright" style="border-top: 2px solid black;">
+            <p>&copy; 2025 My Website. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- footer section end -->
+
+
+
+
+</body>
+<script src="script.js"></script>
+
+<script>
+
+    document.getElementById("currency-btn").addEventListener('click', () => {
+        let currency_to = document.getElementById("currency-dropdown2").value;
+        let currency_from = document.getElementById("currency-dropdown1").value;
+        let currency_value = document.getElementById("currency-input").value;
+        let currency_result = 0;
+
+        // USD values
+        if (currency_from === "USD" && currency_to === "PKR") currency_result = currency_value * 282;
+        else if (currency_from === "USD" && currency_to === "INR") currency_result = currency_value * 88.7;
+        else if (currency_from === "USD" && currency_to === "EUR") currency_result = currency_value * 0.86;
+        else if (currency_from === "USD" && currency_to === "GBP") currency_result = currency_value * 0.76;
+
+        // PKR values
+        else if (currency_from === "PKR" && currency_to === "USD") currency_result = currency_value / 282;
+        else if (currency_from === "PKR" && currency_to === "INR") currency_result = currency_value * 0.314;
+        else if (currency_from === "PKR" && currency_to === "EUR") currency_result = currency_value * 0.00305;
+        else if (currency_from === "PKR" && currency_to === "GBP") currency_result = currency_value * 0.00271;
+
+        // INR values
+        else if (currency_from === "INR" && currency_to === "USD") currency_result = currency_value / 88.7;
+        else if (currency_from === "INR" && currency_to === "PKR") currency_result = currency_value / 0.314;
+        else if (currency_from === "INR" && currency_to === "EUR") currency_result = currency_value * 0.0097;
+        else if (currency_from === "INR" && currency_to === "GBP") currency_result = currency_value * 0.00858;
+
+        // USD values
+        else if (currency_from === "EUR" && currency_to === "USD") currency_result = currency_value / 0.86;
+        else if (currency_from === "EUR" && currency_to === "INR") currency_result = currency_value / 0.0097;
+        else if (currency_from === "EUR" && currency_to === "PKR") currency_result = currency_value / 0.00305;
+        else if (currency_from === "EUR" && currency_to === "GBP") currency_result = currency_value * 0.882;
+
+        // USD values
+        else if (currency_from === "GBP" && currency_to === "USD") currency_result = currency_value / 0.76;
+        else if (currency_from === "GBP" && currency_to === "INR") currency_result = currency_value / 0.00858;
+        else if (currency_from === "GBP" && currency_to === "EUR") currency_result = currency_value / 0.882;
+        else if (currency_from === "GBP" && currency_to === "PKR") currency_result = currency_value / 0.00271;
+
+
+
+
+        document.getElementById("currency-result").innerText = currency_result + " " + currency_to;
+
+
+        if (currency_from === currency_to) {
+            document.getElementById("currency-result").innerText = "Please Choose A Different Values ";
+        } else if (currency_value == "") {
+            document.getElementById("currency-result").innerText = "Please Enter Some Value ";
+        }
+    });
+
+</script>
+
+</html>

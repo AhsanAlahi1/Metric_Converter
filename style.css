@@ -1,0 +1,1129 @@
+@import url('https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Patrick+Hand&family=Tomorrow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    cursor: url(https://cur.cursors-4u.net/cursors/cur-11/cur1054.cur), auto;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+/* navbars style start */
+#navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+    width: 100%;
+    background-color: rgb(67, 40, 24);
+    position: fixed;
+    top: 0px;
+    border-bottom: 1px solid rgb(0, 0, 0);
+    z-index: 3;
+}
+
+#navbar .logo {
+    height: 40px;
+    margin: 0 0 0 10px;
+    margin-left: 3vw;
+    cursor: pointer;
+}
+
+nav ul {
+    list-style-type: none;
+    margin-right: 3vw;
+}
+
+#menu-icon {
+    display: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-family: "Tomorrow", sans-serif;
+    margin: 3vw;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+nav ul li {
+    height: 40px;
+    border-left: 2px solid rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+nav ul li a:hover {
+    color: rgb(222, 218, 255);
+    text-shadow: 3px 3px 7px rgb(198, 197, 246);
+    text-decoration: underline;
+}
+
+#second-nav {
+    height: 60px;
+    background-color: rgb(94, 61, 43);
+    backdrop-filter: blur(5px);
+    position: fixed;
+    width: 100%;
+    top: 80px;
+    z-index: 3;
+}
+
+#second-nav ul {
+    list-style-type: none;
+    font-family: "Tomorrow", sans-serif;
+    width: 100%;
+}
+
+#second-nav ul a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 17px;
+    cursor: pointer;
+}
+
+#second-nav ul a:hover {
+    text-decoration: underline;
+}
+
+#side-navbar {
+    width: 250px;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.781);
+    backdrop-filter: blur(5px);
+    z-index: 4;
+    position: fixed;
+    transform: translateX(-250px);
+    transition: 0.8s ease-out;
+    top: 0;
+}
+
+.logo-sec {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 20px 15px 20px;
+
+}
+
+.logo-side-nav {
+    height: 20px;
+}
+
+.side-nav-items ul {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    list-style-type: none;
+    margin-left: 20px;
+}
+
+.side-nav-items ul li {
+    margin: 0px 20px 20px 0;
+    border-bottom: 2px solid rgb(255, 255, 255);
+    width: 150px;
+}
+
+.side-nav-items ul li a {
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 15px;
+    font-family: "Tomorrow", sans-serif;
+    color: rgb(255, 255, 255);
+}
+
+.side-nav-items ul li:hover {
+    transform: translateX(10%);
+    transition: 1s ease-in-out;
+}
+
+.side-nav-toggle {
+    transform: translateX(0px) !important;
+}
+
+
+
+/* navbars style end */
+
+/* hero-sec start */
+.hero-sec {
+    height: 500px;
+    width: 100%;
+    position: relative;
+    top: 140px;
+    background: #000000ed;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.hero-sec img {
+    height: 700px;
+}
+
+.hero-sec-text {
+    width: 70%;
+    height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10%;
+    margin: 20px;
+    text-align: center;
+}
+
+.hero-sec-text h1 {
+    font-size: 60px;
+    text-align: center;
+    background: linear-gradient(to right, rgb(255, 255, 255), rgb(67, 40, 24));
+    color: transparent;
+    text-shadow: 0 0 40px rgba(67, 40, 24, 0.144);
+    animation: textglow 1s infinite alternate;
+    -webkit-background-clip: text;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+@keyframes textglow {
+    100% {
+        text-shadow: 0 0 10px rgb(67, 40, 24);
+    }
+}
+
+.hero-sec p {
+    color: rgb(255, 255, 255);
+    font-family: "Patrick Hand", cursive;
+    font-size: 35px;
+}
+
+.hero-sec p span {
+    color: red;
+    font-size: 40px;
+}
+
+.hero-sec button {
+    padding: 25px 70px;
+    border-radius: 20px;
+    position: relative;
+    background-color: rgb(67, 40, 24);
+    color: white;
+    z-index: 1;
+    border: none;
+    overflow: hidden;
+    font-family: "Patrick Hand", cursive;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.hero-sec button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    background-color: rgb(82, 64, 54);
+    z-index: -1;
+    transition: all ease 1s;
+}
+
+.hero-sec button:hover::before {
+    width: 100%;
+}
+
+.auto-type-sec {
+    height: 20px;
+}
+
+/* hero-sec end*/
+
+/* box section start*/
+.box-sec {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    column-gap: auto;
+    justify-content: space-evenly;
+    row-gap: 35px;
+    width: 100%;
+    margin-top: 180px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 40px;
+}
+
+.box {
+    height: 400px;
+    width: 300px;
+    border: 2px solid rgb(226, 232, 240);
+    background: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    padding: 17px;
+    text-align: center;
+    border-radius: 10px;
+    transition: all 0.5s ease;
+}
+
+.box:hover {
+    scale: 1.05;
+}
+
+.box img {
+    height: 60px;
+}
+
+.box h2 {
+    font-family: "Tomorrow", sans-serif;
+    color: #ffffff;
+    font-size: 30px;
+}
+
+.box p {
+    font-size: 20px;
+    color: #ffffff;
+    font-family: "Patrick Hand", cursive;
+}
+
+.box .box-btn button {
+    padding: 7px 20px;
+    border-radius: 10px;
+    position: relative;
+    background-color: rgb(67, 40, 24);
+    color: white;
+    z-index: 1;
+    border: none;
+    overflow: hidden;
+    font-family: "Patrick Hand", cursive;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.box-btn button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    background-color: rgb(153, 113, 90);
+    z-index: -1;
+    transition: all ease 1s;
+}
+
+.box .box-btn button:hover::before {
+    width: 100%;
+}
+
+/* box section end */
+
+/* footer section start */
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    background: rgb(67, 40, 24);
+    width: 100%;
+    height: 400px;
+    flex-wrap: wrap;
+}
+
+.copyright {
+    width: 100%;
+    padding: 5px;
+    text-align: center;
+}
+
+.footer {
+    display: flex;
+    align-items: top;
+    justify-content: space-evenly;
+    padding: 40px 10px;
+    width: 100%;
+}
+
+footer img {
+    height: 100px;
+}
+
+footer h2 {
+    font-size: 30px;
+    font-family: "Tomorrow", sans-serif;
+    margin-bottom: 7px;
+    color: #FFFFFF;
+}
+
+footer p {
+    font-size: 20px;
+    font-family: "Patrick Hand", cursive;
+    margin-bottom: 5px;
+    color: #FFFFFF;
+}
+
+footer a {
+    text-decoration: none;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    color: rgb(37, 37, 37);
+}
+
+/* footer section end */
+
+/* FaQs section start */
+
+.Faqs-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    flex-direction: column;
+    margin-bottom: 30px;
+}
+
+.FaQs-sec {
+    margin: 40px;
+    border-radius: 10px;
+    width: 80%;
+    margin: 50px;
+}
+
+.FaQs-sec .question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid rgb(0, 0, 0);
+    padding: 20px;
+    font-size: 25px;
+    color: rgb(0, 0, 0);
+    font-family: "Patrick Hand", cursive;
+}
+
+.question-sec-icon {
+    height: 30px;
+    transition: 0.5s ease all;
+    cursor: pointer;
+    padding: 3px;
+    margin: 10px;
+}
+
+.answer {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    justify-content: space-between;
+    height: 0px;
+    transition: 0.5s ease all;
+    font-family: "Patrick Hand", cursive;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+}
+
+
+.answer-toggle {
+    height: 130px;
+    padding: 15px;
+}
+
+.icon-rotate {
+    transform: rotate(180deg);
+}
+
+/* FaQs section end */
+
+
+/* Artical  page start */
+.artical-container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.artical-heading {
+    font-size: 40px;
+    text-align: center;
+    background: linear-gradient(to right, rgb(11, 6, 6), rgb(67, 40, 24));
+    color: transparent;
+    text-shadow: 0 0 40px rgba(67, 40, 24, 0.144);
+    animation: textglow 1s infinite alternate;
+    -webkit-background-clip: text;
+    font-family: "Space Grotesk", sans-serif;
+    margin-top: 180px;
+    margin-bottom: 40px;
+}
+
+.artical-box {
+    width: 80%;
+    border: 1px solid rgb(0, 110, 255);
+    padding: 25px;
+    border-radius: 20px;
+    margin: 30px;
+    background: #000000;
+    color: rgb(255, 255, 255);
+}
+
+.artical-box-sec1 h1 {
+    font-size: 35px;
+    margin: 10px;
+    font-family: "Patrick Hand", cursive;
+    text-decoration: underline;
+}
+
+.artical-box-sec1 p {
+    font-size: 20px;
+    margin: 20px;
+    font-family: "Tomorrow", sans-serif;
+}
+
+.artical-box-sec2 h2 {
+    font-size: 30px;
+    margin: 20px;
+    font-family: "Patrick Hand", cursive;
+    text-decoration: underline;
+}
+
+.artical-box-sec2 table {
+    border: 1px solid rgb(255, 255, 255);
+    padding: 8px;
+    width: 100%;
+}
+
+.artical-box-sec2 table thead tr th {
+    border: 1px solid rgb(255, 255, 255);
+    padding: 10px;
+    font-size: 20px;
+    font-family: "Patrick Hand", cursive;
+}
+
+.artical-box-sec2 table tbody tr td {
+    border: 1px solid rgb(255, 255, 255);
+    padding: 10px;
+    font-size: 15px;
+    font-family: "Tomorrow", sans-serif;
+}
+
+.artical-box-sec3 h2 {
+    font-size: 30px;
+    margin: 20px;
+    font-family: "Patrick Hand", cursive;
+    text-decoration: underline;
+}
+
+.artical-box-sec3 ul li {
+    font-size: 20px;
+    margin: 20px;
+    font-family: "Tomorrow", sans-serif;
+}
+
+
+/* Artical  page end */
+
+/* history page start */
+
+.history-container {
+    width: 90%;
+    margin: 40px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-family: "Patrick Hand", cursive;
+}
+
+.history-container h2 {
+    margin: 20px 0 10px;
+    color: #2a4d69;
+    font-size: 27px;
+}
+
+.history-container p {
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.history-container ul {
+    margin-left: 20px;
+    padding-left: 10px;
+}
+
+.history-container ul li {
+    margin: 8px 0;
+}
+
+
+/* history page end */
+
+
+/* Conversion page start */
+
+.converter-box {
+    border: 2px solid rgb(0, 0, 0);
+    padding: 40px;
+    border-radius: 20px;
+    background-color: rgb(46, 24, 11);
+    width: 400px;
+    box-shadow: 10px 10px 60px black;
+    font-size: 15px;
+    font-family: "Patrick Hand", cursive;
+    margin: 30px 0px 50px 0px;
+}
+
+
+.conversion {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.converter-box select {
+    width: 300px;
+    height: 40px;
+    margin: 10px 0px;
+    outline: none;
+    border: 1px solid rgb(255, 255, 255);
+    font-size: 15px;
+    border-radius: 8px;
+    background-color: #000000;
+    color: white;
+    padding: 5px;
+}
+
+.converter-box input {
+    width: 300px;
+    height: 40px;
+    margin: 10px 0px;
+    outline: none;
+    border: 2px solid white;
+    font-size: 15px;
+    border-radius: 8px;
+    background-color: #000000;
+    color: white;
+    padding: 5px;
+}
+
+.converter-box input::placeholder {
+    color: white;
+    padding: 5px;
+}
+
+.converter-box button {
+    width: 100px;
+    height: 35px;
+    margin: 20px 0px;
+    color: white;
+    background: black;
+    border: none;
+    transition: 0.5s ease;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.converter-box h2 {
+    color: #fff;
+}
+
+.converter-box button:hover {
+    box-shadow: 5px 5px rgb(131, 131, 131);
+}
+
+
+/* Conversion page end */
+
+
+@media (min-width:1800px) {
+    .box {
+        height: 350px;
+        width: 530px;
+    }
+}
+
+@media (min-width:769px) and (max-width:1600px) {
+    .hero-sec img {
+        height: 500px;
+    }
+
+    .hero-sec-text h1 {
+        font-size: 35px;
+    }
+
+    .hero-sec-text p {
+        font-size: 20px;
+    }
+
+    .hero-sec-text p span {
+        font-size: 25px;
+    }
+
+    .hero-sec-text button {
+        font-size: 20px;
+        padding: 10px 20px;
+        border-radius: 10px;
+    }
+
+    .box {
+        height: 350px;
+        width: 250px;
+    }
+
+}
+
+@media (max-width:880px) {
+    nav ul li {
+        display: none;
+        border: none;
+    }
+
+    #menu-icon {
+        display: block;
+        margin-right: 30px;
+    }
+
+    #navbar .logo {
+        height: 30px;
+    }
+
+    #navbar {
+        height: 60px;
+    }
+
+    #second-nav {
+        display: none;
+    }
+
+    .side-nav-items ul li a {
+        font-size: 20px;
+    }
+
+
+
+    .hero-sec {
+        height: 330px;
+        width: 100%;
+        position: relative;
+        top: 60px;
+    }
+
+    .hero-sec img {
+        height: 300px;
+    }
+
+    .hero-sec-text {
+        width: 70%;
+        height: 250px;
+        margin: 20px;
+    }
+
+    .hero-sec-text h1 {
+        font-size: 25px;
+    }
+
+    .hero-sec-text p {
+        font-size: 15px;
+    }
+
+    .hero-sec-text p span {
+        font-size: 17px;
+    }
+
+    .hero-sec-text button {
+        font-size: 15px;
+        padding: 10px 15px;
+        border-radius: 10px;
+    }
+
+    .box-sec {
+        grid-template-columns: auto auto;
+        margin-top: 100px;
+    }
+
+    .box {
+        height: 350px;
+        width: 250px;
+    }
+
+    footer {
+        width: 100%;
+        height: 300px;
+    }
+
+    footer img {
+        height: 35px;
+    }
+
+    footer h2 {
+        font-size: 20px;
+    }
+
+    footer p {
+        font-size: 12px;
+        font-family: "Patrick Hand", cursive;
+        margin-bottom: 5px;
+        color: #FFFFFF;
+    }
+
+    .heading-sec {
+        margin: 100px 20px 20px 20px;
+        font-size: 20px;
+    }
+
+
+    .FaQs-sec .question {
+        font-size: 17px;
+    }
+
+
+    .answer {
+        font-size: 17px;
+    }
+
+
+    .artical-heading {
+        font-size: 30px;
+        margin: 100px 10px 20px 10px;
+    }
+
+    .artical-box-sec1 h1 {
+        font-size: 25px;
+    }
+
+    .artical-box-sec1 p {
+        font-size: 12px;
+    }
+
+    .artical-box-sec2 h2 {
+        font-size: 20px;
+    }
+
+    .artical-box-sec2 table thead tr th {
+        font-size: 15px;
+    }
+
+    .artical-box-sec2 table tbody tr td {
+        font-size: 10px;
+    }
+
+    .artical-box-sec3 h2 {
+        font-size: 20px;
+    }
+
+    .artical-box-sec3 ul li {
+        font-size: 15px;
+    }
+
+
+    .images-sec img {
+        height: 200px;
+        width: 200px;
+    }
+
+}
+
+
+@media (min-width:376px) and (max-width:570px) {
+    .hero-image {
+        display: none;
+    }
+
+    .hero-sec button {
+        height: 35px;
+        width: 85px;
+        font-size: 15px;
+        padding: 5px 10px;
+        border-radius: 10px;
+    }
+
+    .hero-sec {
+        height: 280px;
+    }
+
+    .hero-sec-text h1 {
+        font-size: 25px;
+    }
+
+    .hero-sec-text p {
+        font-size: 17px;
+    }
+
+    .hero-sec-text p span {
+        font-size: 18px;
+    }
+
+    .side-nav-items ul li {
+        font-size: 40px;
+    }
+
+    .box-sec {
+        grid-template-columns: auto;
+        margin-top: 100px;
+    }
+
+    .box {
+        height: 350px;
+        width: 300px;
+    }
+
+    footer {
+        width: 100%;
+        height: 250px;
+    }
+
+    footer img {
+        height: 20px;
+    }
+
+    footer h2 {
+        font-size: 10px;
+    }
+
+    footer p {
+        font-size: 7px;
+    }
+
+    .heading-sec {
+        margin: 100px 20px 20px 20px;
+        font-size: 17px;
+    }
+
+
+    .FaQs-sec .question {
+        font-size: 14px;
+    }
+
+
+    .answer {
+        font-size: 14px;
+    }
+
+    .artical-heading {
+        font-size: 20px;
+    }
+
+    .artical-box-sec1 h1 {
+        font-size: 17px;
+    }
+
+    .artical-box-sec1 p {
+        font-size: 10px;
+    }
+
+    .artical-box-sec2 h2 {
+        font-size: 15px;
+    }
+
+    .artical-box-sec2 table thead tr th {
+        font-size: 10px;
+    }
+
+    .artical-box-sec2 table tbody tr td {
+        font-size: 7px;
+    }
+
+    .artical-box-sec3 h2 {
+        font-size: 15px;
+    }
+
+    .artical-box-sec3 ul li {
+        font-size: 9px;
+    }
+
+    .images-sec img {
+        height: 120px;
+        width: 120px;
+    }
+
+    .history-container h2 {
+        font-size: 15px;
+    }
+
+    .history-container p {
+        font-size: 10px;
+    }
+
+    .history-container ul li {
+        font-size: 10px;
+    }
+
+    .converter-box {
+        width: 300px;
+    }
+
+
+    .converter-box select {
+        width: 200px;
+        height: 40px;
+    }
+
+    .converter-box input {
+        width: 200px;
+    }
+}
+
+@media (min-width:0px) and (max-width:375px) {
+    .hero-image {
+        display: none;
+    }
+
+    .hero-sec button {
+        height: 20px;
+        width: 50px;
+        font-size: 7px;
+        padding: 5px 10px;
+        border-radius: 8px;
+    }
+
+    .hero-sec {
+        height: 220px;
+    }
+
+    .hero-sec-text p {
+        font-size: 12px;
+    }
+
+    .hero-sec-text p span {
+        font-size: 14px;
+    }
+
+    .hero-sec-text h1 {
+        font-size: 17px;
+    }
+
+
+    .box-sec {
+        grid-template-columns: auto;
+        margin-top: 100px;
+    }
+
+    .box {
+        height: 300px;
+        width: 200px;
+    }
+
+    .box h2 {
+        font-size: 25px;
+    }
+
+    .box p {
+        font-size: 15px;
+    }
+
+
+    footer {
+        width: 100%;
+        height: 200px;
+    }
+
+    footer img {
+        height: 20px;
+    }
+
+    footer .footer-sec2 {
+        display: none;
+    }
+
+    footer h2 {
+        font-size: 10px;
+    }
+
+    footer p {
+        font-size: 7px;
+    }
+
+
+    .FaQs-sec .question {
+        font-size: 10px;
+    }
+
+
+    .answer {
+        font-size: 12px;
+    }
+
+    .artical-heading {
+        font-size: 20px;
+    }
+
+    .artical-box {
+        width: 90%;
+    }
+
+    .artical-box-sec1 h1 {
+        font-size: 15px;
+    }
+
+    .artical-box-sec1 p {
+        font-size: 8px;
+    }
+
+    .artical-box-sec2 h2 {
+        font-size: 12px;
+    }
+
+    .artical-box-sec2 table thead tr th {
+        font-size: 8px;
+    }
+
+    .artical-box-sec2 table tbody tr td {
+        font-size: 6px;
+    }
+
+    .artical-box-sec3 h2 {
+        font-size: 12px;
+    }
+
+    .artical-box-sec3 ul li {
+        font-size: 9px;
+    }
+
+    .images-sec img {
+        height: 80px;
+        width: 80px;
+        margin: 10px 10px 20px 10px;
+    }
+
+    .history-container h2 {
+        font-size: 15px;
+    }
+
+    .history-container p {
+        font-size: 10px;
+    }
+
+    .history-container ul li {
+        font-size: 10px;
+    }
+
+    .converter-box {
+        width: 230px;
+    }
+
+
+    .converter-box select {
+        width: 140px;
+        height: 40px;
+    }
+
+    .converter-box input {
+        width: 140px;
+    }
+    .converter-box h2 {
+       font-size: 15px;
+    }
+
+}

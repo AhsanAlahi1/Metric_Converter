@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MetricConverter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav id="navbar">
+        <a href="index.html"><img src="images/logo.png" class="logo" alt="logo"></a>
+        <div class="nav-items">
+            <ul class="flex">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="History.html">History</a></li>
+                <li><a href="Artical.html">Articles</a></li>
+                <li><a href="FaQs.html">FAQs</a></li>
+            </ul>
+        </div>
+        <img src="images/menu icon.png" alt="menu icon" id="menu-icon" style="height: 20px; cursor: pointer;">
+    </nav>
+    <!-- secoond navber -->
+    <!-- sider-navbar start -->
+    <div id="side-navbar">
+        <div class="logo-sec">
+            <img src="images/logo.png" alt="logo" style="height: 30px;">
+            <img src="images/crosse.png" id="crose-icon" alt="crose image">
+        </div>
+        <div class="side-nav-items">
+            <ul>
+                <li><a href="Index.html">Home</a></li>
+                <li><a href="History.html">History</a></li>
+                <li><a href="Artical.html">Articles</a></li>
+                <li><a href="FaQs.html">FAQs</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- sider-navbar end -->
+    <div id="second-nav" class="flex">
+        <ul class="flex">
+            <li><a href="Area.html">Area</a></li>
+            <li><a href="Lenght.html">Length</a></li>
+            <li><a href="Volume.html">Volume</a></li>
+            <li><a href="Mass.html">Mass</a></li>
+            <li><a href="Temperature.html">Temperature</a></li>
+            <li><a href="Currency.html">Currency</a></li>
+        </ul>
+    </div>
+
+    <!-- navbar end -->
+
+
+
+
+    <!-- hero section start -->
+    <div class="hero-sec">
+        <div class="hero-sec-text">
+            <h1>Welcome to Metric Conversion Tool</h1>
+            <p class="auto-type-sec">Convert any unit instantly — from inches to <span class="auto-type"></span></p>
+            <p>Learn, explore, and measure the world with accuracy and ease!</p>
+            <a href="Lenght.html"><button class="hero-sec-btn">Let's Start</button></a>
+        </div>
+        <img src="images/9WFayoaUR-OgDGBo2GKerw-Photoroom.png" alt="image" class="hero-image">
+    </div>
+    <!-- hero section end -->
+    <!-- box section start -->
+    <div class="box-sec">
+        <div class="box">
+            <img src="images/area.png" alt="Image">
+            <h2>Area</h2>
+            <p>Area is the amount of surface covered by a shape or figure on a plane.</p>
+            <a href="Area.html" class="box-btn"><button>Let's Start</button></a>
+        </div>
+        <div class="box">
+            <img src="images/currency-icon.png" alt="Image">
+            <h2>Currency</h2>
+            <p>Currency is the system of money used in a country for buying and selling.</p>
+            <a href="Currency.html" class="box-btn"><button>Let's Start</button></a>
+        </div>
+        <div class="box">
+            <img src="images/mass-icon.png" alt="Image">
+            <h2>Mass</h2>
+            <p>Mass is the amount of matter present in an object or substance.</p>
+            <a href="Mass.html" class="box-btn"><button>Let's Start</button></a>
+        </div>
+        <div class="box">
+            <img src="images/scale-icon.png" alt="Image">
+            <h2>Lenght</h2>
+            <p>Length is the measurement of how long an object or distance is.</p>
+            <a href="Lenght.html" class="box-btn"><button>Let's Start</button></a>
+        </div>
+        <div class="box">
+            <img src="images/temperature-icon.png" alt="Image">
+            <h2>Temperature</h2>
+            <p>Temperature is the measure of how hot or cold an object or substance is.</p>
+            <a href="Temperature.html" class="box-btn"><button>Let's Start</button></a>
+        </div>
+        <div class="box">
+            <img src="images/volume-icon.png" alt="Image">
+            <h2>Volume</h2>
+            <p>Volume is the amount of space occupied by an object or substance.</p>
+            <a href="Volume.html" class="box-btn"><button>Let's Start</button></a>
+        </div>
+    </div>
+    <!-- box section end -->
+
+
+    <!-- footer section start-->
+    <footer>
+        <div class="footer">
+            <div class="footer-sec1">
+                <img src="images/logo.png" alt="logo">
+                <h2>Metric Converter</h2>
+            </div>
+            <div class="footer-sec2">
+                <h2>Contact</h2>
+                <p>+92 3338281608</p>
+                <p>ahsanilahi540@gmail.com</p>
+            </div>
+            <div class="footer-sec3">
+                <h2>Company</h2>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="History.html">History</a></p>
+                <p><a href="Artical.html">Artical</a></p>
+                <p><a href="FaQs.html">FaQs</a></p>
+            </div>
+        </div>
+        <div class="copyright" style="border-top: 2px solid black;">
+            <p>&copy; 2025 My Website. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- footer section end -->
+</body>
+<!-- type js -->
+<script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+<script>
+    var typed = new Typed(".auto-type", {
+        strings: ["Feet", "Centemeter", "Milimeter", "Volume", "Temperature", "Area"],
+        typeSpeed: 250,
+        backSpeed: 50,
+        backDelay: 500,
+        loop: true,
+    });
+</script>
+<!-- type js end -->
+<script src="script.js"></script>
+
+</html>

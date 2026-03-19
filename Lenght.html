@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MetricConverter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav id="navbar">
+        <a href="index.html"><img src="images/logo.png" class="logo" alt="logo"></a>
+        <div class="nav-items">
+            <ul class="flex">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="History.html">History</a></li>
+                <li><a href="Artical.html">Articles</a></li>
+                <li><a href="FaQs.html">FAQs</a></li>
+            </ul>
+        </div>
+        <img src="images/menu icon.png" alt="menu icon" id="menu-icon" style="height: 20px;">
+    </nav>
+    <!-- secoond navber -->
+    <!-- sider-navbar start -->
+    <div id="side-navbar">
+        <div class="logo-sec">
+            <img src="images/logo.png" alt="logo" style="height: 30px;">
+            <img src="images/crosse.png" id="crose-icon" alt="crose image">
+        </div>
+        <div class="side-nav-items">
+            <ul>
+                <li><a href="Index.html">Home</a></li>
+                <li><a href="History.html">History</a></li>
+                <li><a href="Artical.html">Articles</a></li>
+                <li><a href="FaQs.html">FAQs</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- sider-navbar end -->
+    <div id="second-nav" class="flex">
+        <ul class="flex">
+            <li><a href="Area.html">Area</a></li>
+            <li><a href="Lenght.html">Length</a></li>
+            <li><a href="Volume.html">Volume</a></li>
+            <li><a href="Mass.html">Mass</a></li>
+            <li><a href="Temperature.html">Temperature</a></li>
+            <li><a href="Currency.html">Currency</a></li>
+        </ul>
+    </div>
+
+    <!-- navbar end -->
+
+
+
+
+
+    <!-- Lenght converter start -->
+    <div class="artical-heading">
+        <h1>Length Converter</h1>
+    </div>
+    <section class="conversion">
+        <div class="converter-box">
+            <div class="con-sec1">
+                <select class="dropdown1" id="lenght-dropdown1">
+                    <option value="Inches">Inches</option>
+                    <option value="Feet">Feet</option>
+                    <option value="Milimeter">Milimeter</option>
+                    <option value="Meter">Meter</option>
+                    <option value="Yards">Yards</option>
+                    <option value="Miles">Miles</option>
+                    <option value="Kilometers">Kilometers</option>
+                </select>
+
+                <select class="dropdown2" id="lenght-dropdown2">
+                    <option value="Feet">Feet</option>
+                    <option value="Milimeter">Milimeter</option>
+                    <option value="Meter">Meter</option>
+                    <option value="Inches">Inches</option>
+                    <option value="Yards">Yards</option>
+                    <option value="Miles">Miles</option>
+                    <option value="Kilometers">Kilometers</option>
+                </select>
+            </div>
+            <div class="lenght-con-sec2">
+                <input type="number" id="lenght-input" placeholder="Enter The Value">
+                <h2 id="lenght-result"></h2>
+            </div>
+            <button class="convert-button" id="lenght-btn">Convert</button>
+        </div>
+    </section>
+
+    <!-- Lenght converter end -->
+
+        <!-- footer section start-->
+    <footer>
+        <div class="footer">
+            <div class="footer-sec1">
+                <img src="images/logo.png" alt="logo">
+                <h2>Metric Converter</h2>
+            </div>
+            <div class="footer-sec2">
+                <h2>Contact</h2>
+                <p>+92 3338281608</p>
+                <p>ahsanilahi540@gmail.com</p>
+            </div>
+            <div class="footer-sec3">
+                <h2>Company</h2>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="History.html">History</a></p>
+                <p><a href="Artical.html">Artical</a></p>
+                <p><a href="FaQs.html">FaQs</a></p>
+            </div>
+        </div>
+        <div class="copyright" style="border-top: 2px solid black;">
+            <p>&copy; 2025 My Website. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- footer section end -->
+
+
+
+
+
+</body>
+<script src="script.js"></script>
+
+<script>
+
+    document.getElementById("lenght-btn").addEventListener('click', () => {
+        let lenght_to = document.getElementById("lenght-dropdown2").value;
+        let lenght_from = document.getElementById("lenght-dropdown1").value;
+        let lenght_value = document.getElementById("lenght-input").value;
+        let lenght_result = 0;
+
+        // inches values
+        if (lenght_from === "Inches" && lenght_to === "Feet") lenght_result = lenght_value / 12;
+        else if (lenght_from === "Inches" && lenght_to === "Milimeter") lenght_result = lenght_value * 25.4;
+        else if (lenght_from === "Inches" && lenght_to === "Meter") lenght_result = lenght_value * 0.0254;
+        else if (lenght_from === "Inches" && lenght_to === "Yards") lenght_result = lenght_value / 36;
+        else if (lenght_from === "Inches" && lenght_to === "Miles") lenght_result = lenght_value / 63360;
+        else if (lenght_from === "Inches" && lenght_to === "Kilometers") lenght_result = lenght_value / 39370;
+
+        // feet values 
+        else if (lenght_from === "Feet" && lenght_to === "Inches") lenght_result = lenght_value * 12;
+        else if (lenght_from === "Feet" && lenght_to === "Milimeter") lenght_result = lenght_value * 304.8;
+        else if (lenght_from === "Feet" && lenght_to === "Meter") lenght_result = lenght_value / 3.281;
+        else if (lenght_from === "Feet" && lenght_to === "Yards") lenght_result = lenght_value / 3;
+        else if (lenght_from === "Feet" && lenght_to === "Miles") lenght_result = lenght_value / 5280;
+        else if (lenght_from === "Feet" && lenght_to === "Kilometers") lenght_result = lenght_value / 3281;
+
+        // Milimeter values
+        else if (lenght_from === "Milimeter" && lenght_to === "Inches") lenght_result = lenght_value / 25.4;
+        else if (lenght_from === "Milimeter" && lenght_to === "Feet") lenght_result = lenght_value / 304.8;
+        else if (lenght_from === "Milimeter" && lenght_to === "Meter") lenght_result = lenght_value / 1000;
+        else if (lenght_from === "Milimeter" && lenght_to === "Yards") lenght_result = lenght_value / 914.4;
+        else if (lenght_from === "Milimeter" && lenght_to === "Miles") lenght_result = lenght_value / 1609344;
+        else if (lenght_from === "Milimeter" && lenght_to === "Kilometers") lenght_result = lenght_value / 1000000;
+
+        // meter values
+        else if (lenght_from === "Meter" && lenght_to === "Inches") lenght_result = lenght_value * 39.37;
+        else if (lenght_from === "Meter" && lenght_to === "Feet") lenght_result = lenght_value * 3.281;
+        else if (lenght_from === "Meter" && lenght_to === "Milimeter") lenght_result = lenght_value * 1000;
+        else if (lenght_from === "Meter" && lenght_to === "Yards") lenght_result = lenght_value * 1.094;
+        else if (lenght_from === "Meter" && lenght_to === "Miles") lenght_result = lenght_value / 1609;
+        else if (lenght_from === "Meter" && lenght_to === "Kilometers") lenght_result = lenght_value / 1000;
+
+        // Yard values
+        else if (lenght_from === "Yards" && lenght_to === "Inches") lenght_result = lenght_value * 36;
+        else if (lenght_from === "Yards" && lenght_to === "Feet") lenght_result = lenght_value * 3;
+        else if (lenght_from === "Yards" && lenght_to === "Milimeter") lenght_result = lenght_value * 914.4;
+        else if (lenght_from === "Yards" && lenght_to === "Meter") lenght_result = lenght_value / 1.094;
+        else if (lenght_from === "Yards" && lenght_to === "Miles") lenght_result = lenght_value / 1760;
+        else if (lenght_from === "Yards" && lenght_to === "Kilometers") lenght_result = lenght_value / 1094;
+
+        // miles values
+        else if (lenght_from === "Miles" && lenght_to === "Inches") lenght_result = lenght_value * 63360;
+        else if (lenght_from === "Miles" && lenght_to === "Feet") lenght_result = lenght_value * 5280;
+        else if (lenght_from === "Miles" && lenght_to === "Milimeter") lenght_result = lenght_value * 1609344000;
+        else if (lenght_from === "Miles" && lenght_to === "Meter") lenght_result = lenght_value * 1609;
+        else if (lenght_from === "Miles" && lenght_to === "Yards") lenght_result = lenght_value * 1760;
+        else if (lenght_from === "Miles" && lenght_to === "Kilometers") lenght_result = lenght_value * 1.609;
+
+        // kilometers value
+        else if (lenght_from === "Kilometers" && lenght_to === "Inches") lenght_result = lenght_value * 39370;
+        else if (lenght_from === "Kilometers" && lenght_to === "Feet") lenght_result = lenght_value * 3281;
+        else if (lenght_from === "Kilometers" && lenght_to === "Milimeter") lenght_result = lenght_value * 1000000;
+        else if (lenght_from === "Kilometers" && lenght_to === "Meter") lenght_result = lenght_value * 1000;
+        else if (lenght_from === "Kilometers" && lenght_to === "Yards") lenght_result = lenght_value * 1094;
+        else if (lenght_from === "Kilometers" && lenght_to === "Miles") lenght_result = lenght_value / 1.609;
+
+
+
+        document.getElementById("lenght-result").innerText = lenght_result + " " + lenght_to;
+
+
+        if (lenght_from === lenght_to) {
+            document.getElementById("lenght-result").innerText = "Please Choose A Different Values ";
+        } else if (lenght_value == "") {
+            document.getElementById("lenght-result").innerText = "Please Enter Some Value ";
+        }
+    });
+
+</script>
+
+</html>

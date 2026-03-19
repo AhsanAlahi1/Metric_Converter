@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MetricConverter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav id="navbar">
+        <a href="index.html"><img src="images/logo.png" class="logo" alt="logo"></a>
+        <div class="nav-items">
+            <ul class="flex">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="History.html">History</a></li>
+                <li><a href="Artical.html">Articles</a></li>
+                <li><a href="FaQs.html">FAQs</a></li>
+            </ul>
+        </div>
+        <img src="images/menu icon.png" alt="menu icon" id="menu-icon" style="height: 20px;">
+    </nav>
+    <!-- secoond navber -->
+    <!-- sider-navbar start -->
+    <div id="side-navbar">
+        <div class="logo-sec">
+            <img src="images/logo.png" alt="logo" style="height: 30px;">
+            <img src="images/crosse.png" id="crose-icon" alt="crose image">
+        </div>
+        <div class="side-nav-items">
+            <ul>
+                <li><a href="Index.html">Home</a></li>
+                <li><a href="History.html">History</a></li>
+                <li><a href="Artical.html">Articles</a></li>
+                <li><a href="FaQs.html">FAQs</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- sider-navbar end -->
+    <div id="second-nav" class="flex">
+        <ul class="flex">
+            <li><a href="Area.html">Area</a></li>
+            <li><a href="Lenght.html">Length</a></li>
+            <li><a href="Volume.html">Volume</a></li>
+            <li><a href="Mass.html">Mass</a></li>
+            <li><a href="Temperature.html">Temperature</a></li>
+            <li><a href="Currency.html">Currency</a></li>
+        </ul>
+    </div>
+
+    <!-- navbar end -->
+
+
+
+    <!-- temperature converter start -->
+    <div class="artical-heading">
+        <h1>Temperature Converter</h1>
+    </div>
+    <section class="conversion">
+        <div class="converter-box">
+                <select class="dropdown1" id="Temperature-dropdown1">
+                    <option value="Fahrenheit">Fahrenheit</option>
+                    <option value="Celsius">Celsius</option>
+                </select>
+
+                <select class="dropdown2" id="Temperature-dropdown2">
+                    <option value="Celsius">Celsius</option>
+                    <option value="Fahrenheit">Fahrenheit</option>
+                </select>
+                <input type="number" id="Temperature-input" placeholder="Enter The Value">
+                <h2 id="Temperature-result"></h2>
+            <button class="convert-button" id="Temperature-btn">Convert</button>
+        </div>
+    </section>
+
+    <!-- temperature converter end -->
+
+        <!-- footer section start-->
+    <footer>
+        <div class="footer">
+            <div class="footer-sec1">
+                <img src="images/logo.png" alt="logo">
+                <h2>Metric Converter</h2>
+            </div>
+            <div class="footer-sec2">
+                <h2>Contact</h2>
+                <p>+92 3338281608</p>
+                <p>ahsanilahi540@gmail.com</p>
+            </div>
+            <div class="footer-sec3">
+                <h2>Company</h2>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="History.html">History</a></p>
+                <p><a href="Artical.html">Artical</a></p>
+                <p><a href="FaQs.html">FaQs</a></p>
+            </div>
+        </div>
+        <div class="copyright" style="border-top: 2px solid black;">
+            <p>&copy; 2025 My Website. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- footer section end -->
+
+
+
+
+</body>
+<script src="script.js"></script>
+
+<script>
+
+    document.getElementById("Temperature-btn").addEventListener('click', () => {
+        let Temperature_to = document.getElementById("Temperature-dropdown2").value;
+        let Temperature_from = document.getElementById("Temperature-dropdown1").value;
+        let Temperature_value = document.getElementById("Temperature-input").value;
+        let Temperature_result = 0;
+
+        // inches values
+        if (Temperature_from === "Fahrenheit" && Temperature_to === "Celsius") Temperature_result = (Temperature_value - 32) * 5 / 9;
+        else if (Temperature_from === "Celsius" && Temperature_to === "Fahrenheit") Temperature_result = (Temperature_value * 9 / 5) + 32;
+
+
+
+        document.getElementById("Temperature-result").innerText = Temperature_result + " " + Temperature_to;
+
+
+        if (Temperature_from === Temperature_to) {
+            document.getElementById("Temperature-result").innerText = "Please Choose A Different Values ";
+        } else if (Temperature_value == "") {
+            document.getElementById("Temperature-result").innerText = "Please Enter Some Value ";
+        }
+    });
+</script>
+
+</html>
